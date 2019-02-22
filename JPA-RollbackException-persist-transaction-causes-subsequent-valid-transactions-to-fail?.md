@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/13638944/jpa-rollbackexception-persist-transaction-causes-subsequent-valid-transactions-t
