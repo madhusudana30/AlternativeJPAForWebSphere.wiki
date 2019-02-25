@@ -1,0 +1,1 @@
+Spring ignores Transaction method when @Transaction on private method or method created and used in same method because it can not do proxy instead it goes on the this variable.
