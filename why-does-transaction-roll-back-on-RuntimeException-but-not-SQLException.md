@@ -12,3 +12,6 @@ This is common behaviour across all Spring transaction APIs. By default, if a Ru
 The rationale behind this is that RuntimeException classes are generally taken by Spring to denote unrecoverable error conditions.
 
 This behaviour can be changed from the default, if you wish to do so, but how to do this depends on how you use the Spring API, and how you set up your transaction manager.
+
+
+ While the Spring default behavior for declarative transaction management follows EJB convention (roll back is automatic only on unchecked exceptions), it is often useful to customize this behavior.
