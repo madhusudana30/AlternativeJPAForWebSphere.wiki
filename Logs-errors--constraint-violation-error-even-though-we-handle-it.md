@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/34908886/tweak-hibernate-logging-level-for-one-specific-jdbc-error
