@@ -1,15 +1,14 @@
 It seems like not possible to return first javascript method to browser immediately without completing the second call.
 
-onClick="showCurtain(); savereport"
+onClick="mask(); repo()"
 
 
 
-We are unable to bring wait curtain immediately after click on save report button for this functionality beacuase there is no ajax call, page submit.It just that calls two different javascript functions/ actions, one action is show curtain and other is print PDF so onclick event waits to complete both actions after that shows curtain first and then in few seconds pdf.
 
 There are 2 solutions to this problem:
 
 1) Make a dummy ajax call and in response/error perform pdf operation.
-
+     make sure to add timeout, it can BOMB in AIX environments
 2) Disable the button as soon as user clicks on Save Report Button and enable back the Save Report button after the print pdf action.
  document.getElementById("saveReportBtn").disabled = true;
  document.getElementById("saveReportBtn").disabled = false;
