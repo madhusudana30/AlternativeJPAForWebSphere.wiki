@@ -1,0 +1,1 @@
+https://stackoverflow.com/questions/5478328/jpa-jointable-annotation
