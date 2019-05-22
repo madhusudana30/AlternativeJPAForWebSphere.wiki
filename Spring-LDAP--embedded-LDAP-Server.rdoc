@@ -16,7 +16,7 @@
 * https://docs.ldap.com/ldap-sdk/docs/in-memory-directory-server.html
 
 
-((*Testing*))
+= Testing
 15.1. Using Embedded Server
 spring-ldap-test bring an embedded ldap server based on ApacheDS or UnboundID.
 
