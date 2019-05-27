@@ -1,0 +1,1 @@
+https://www.slideshare.net/Graylog/graylog-engineering-design-your-architecture
