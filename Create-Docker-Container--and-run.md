@@ -5,7 +5,9 @@
 
 Dockerfile filename is "Dockerfile"
 
+* Traditionally, the Dockerfile is called Dockerfile and located in the root of the context. You use the -f flag with docker build to point to a Dockerfile anywhere in your file system.
 
+* $ docker build -f /path/to/a/Dockerfile .
 **Errors:**
 * https://stackoverflow.com/questions/28996907/docker-build-requires-1-argument-see-docker-build-help
 
