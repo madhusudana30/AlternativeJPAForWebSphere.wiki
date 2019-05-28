@@ -2,6 +2,10 @@
 
 * https://examples.javacodegeeks.com/devops/docker/docker-tutorial-for-java-developers/
 
+
+Dockerfile filename is "Dockerfile"
+
+
 **Errors:**
 * https://stackoverflow.com/questions/28996907/docker-build-requires-1-argument-see-docker-build-help
 
