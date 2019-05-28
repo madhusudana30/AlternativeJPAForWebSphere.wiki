@@ -11,6 +11,9 @@ Dockerfile filename is "Dockerfile"
 
 docker build -t hello . (. means DockerFile is exist in current directory)
 
+**Run Docker Image:**
+
+docker run hello
 
 **Load Docker Image offline:**
 
