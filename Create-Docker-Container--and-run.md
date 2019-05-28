@@ -1,3 +1,11 @@
+**SAMPLE: Create Docker image from docker file.**
+
+* https://examples.javacodegeeks.com/devops/docker/docker-tutorial-for-java-developers/
+
+**Errors:**
+* https://stackoverflow.com/questions/28996907/docker-build-requires-1-argument-see-docker-build-help
+
+docker build -t hello . (. means DockerFile is exist in current directory)
 
 
 **Load Docker Image offline:**
