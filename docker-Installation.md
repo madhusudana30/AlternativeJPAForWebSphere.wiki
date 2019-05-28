@@ -21,3 +21,4 @@ https://www.tecmint.com/install-docker-and-learn-containers-in-centos-rhel-7-6/1
 **Remove Docker **
 
 https://stackoverflow.com/questions/48962730/docker-not-completely-removed* 
+* https://docs.docker.com/install/linux/docker-ce/centos/
