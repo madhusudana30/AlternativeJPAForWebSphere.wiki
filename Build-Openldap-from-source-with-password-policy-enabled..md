@@ -11,6 +11,7 @@
 *      yum install cyrus-sasl-devel
 *      ./configure --prefix=/etc/openldap  --sysconfdir=/etc  --localstatedir=/var  --libexecdir=/usr/lib64  --disable-static --with-tls=openssl  --with-cyrus-sasl  --enable-dynamic  --enable-crypt --enable-spasswd --enable-slapd  --enable-modules --enable-rlookups --enable-backends=mod --disable-ndb --disable-sql --disable-bdb --disable-hdb --enable-mdb --enable-overlays=mod --disable-perl
 *      make depend
+*      make 
 * 	 reboot
 * 	 make test
 * 	 make install
