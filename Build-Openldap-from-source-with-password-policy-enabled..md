@@ -76,32 +76,32 @@
 					Check the status with following command:
 					systemctl status slapd
  
-  systemctl daemon-reload
-  systemctl start slapd (while starting if there are any permission issues, give full permissions and try again.)
-  
-  cd /etc/openldap/bin/
-  # update ldif files as per your needs (update to admin user and password to secret hashed in ../grantPermissions.ldif,serviceAccounts.ldif)
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../fraud.ldif -h  angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../serviceAccounts.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=admin,cn=config" -f ../grantPermissions.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../defaultTenant.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../defaultTenantGroup.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../user.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapmodify -W -D  cn=admin,ou=users,dc=company,dc=com -f ../addUserToGroup.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=admin,cn=config" -f ../ppolicy_overlay.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../policy.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapmodify -W -D cn=admin,ou=users,dc=company,dc=com -f ../addPPolicyToUser.ldif  -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../addClients.ldif -h angularmachine
-  chmod -R 777 slapd.d/
-  ./ldapmodify  -x -a -W -D "cn=admin,cn=config" -f ../resetPWD.ldif -h angularmachine
-  chmod -R 777 slapd.d/
+*   systemctl daemon-reload
+*   systemctl start slapd (while starting if there are any permission issues, give full permissions and try again.)
+*   
+*   cd /etc/openldap/bin/
+*   # update ldif files as per your needs (update to admin user and password to secret hashed in ../grantPermissions.ldif,serviceAccounts.ldif)
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../fraud.ldif -h  angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../serviceAccounts.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=admin,cn=config" -f ../grantPermissions.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../defaultTenant.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../defaultTenantGroup.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../user.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapmodify -W -D  cn=admin,ou=users,dc=company,dc=com -f ../addUserToGroup.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=admin,cn=config" -f ../ppolicy_overlay.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../policy.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapmodify -W -D cn=admin,ou=users,dc=company,dc=com -f ../addPPolicyToUser.ldif  -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapadd -x -a -W -D "cn=manager,dc=company,dc=com" -f ../addClients.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
+*   ./ldapmodify  -x -a -W -D "cn=admin,cn=config" -f ../resetPWD.ldif -h angularmachine
+*   chmod -R 777 slapd.d/
