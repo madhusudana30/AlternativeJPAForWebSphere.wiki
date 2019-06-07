@@ -1,3 +1,5 @@
+https://dzone.com/articles/disable-multiple-logins-same
+
 https://wiki.pentaho.com/display/ServerDoc2x/Concurrent+Sessions+%28Preventing+Users+from+Logging+in+More+Than+Once%29
 
 
