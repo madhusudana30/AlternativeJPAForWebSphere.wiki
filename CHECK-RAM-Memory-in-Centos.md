@@ -1,0 +1,1 @@
+https://www.cyberciti.biz/faq/centos-memory-info-usage-command/
