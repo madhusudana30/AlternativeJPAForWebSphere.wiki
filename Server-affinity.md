@@ -1,1 +1,3 @@
 Server affinity refers to the ability of a load balancer or router to send a user's request to the same server where their session was initiated. If session-failover is supported by the application or networking layout, server affinity is not required, as it doesn't matter which server serves the request.
+
+https://www.haproxy.com/blog/load-balancing-affinity-persistence-sticky-sessions-what-you-need-to-know/
